@@ -178,6 +178,40 @@ https://incredible-duckanoo-5e34c0.netlify.app/
 
 ---
 
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.vercel.app/api?username=harish-krishnapuram&show_icons=true&theme=tokyonight&hide_border=true)
+
+---
+
+## 🔥 GitHub Streak
+
+![](https://streak-stats.demolab.com?user=harish-krishnapuram&theme=tokyonight&hide_border=true)
+
+---
+
+## 📈 Top Languages
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=harish-krishnapuram&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 📉 Contribution Graph
+
+[![Harish's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=harish-krishnapuram&theme=tokyo-night)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+
+---
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=harish-krishnapuram&theme=tokyonight&no-frame=true&row=1&column=6)
+
+---
+
+## 👀 Profile Views
+
+![](https://komarev.com/ghpvc/?username=harish-krishnapuram&label=Profile%20Views&color=0e75b6&style=flat)
+
 # 🚀 Current Project
 
 ## Online Coding Platform
